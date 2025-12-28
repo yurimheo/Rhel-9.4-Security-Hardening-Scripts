@@ -1,0 +1,33 @@
+# Backup files
+*.bak
+*.backup
+*~
+*.swp
+*.swo
+
+# Log files
+*.log
+logs/
+hardening_*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Verification reports
+hardening_verify_*/
+*_verify.txt
+verify_reports/
+
+# System-specific files
+.DS_Store
+Thumbs.db
+
+# Backup directories
+backup/
+backups/
+
+# Runtime data
+*.pid
+*.lock
